@@ -1,0 +1,15 @@
+# Never commit MSI's BIOS or anything built from it
+*.ROM
+*.rom
+*.1[0-9A-Z][0-9A-Z]
+*.cap
+*.bin
+*.ocb
+# Build output
+out/
+*.efi
+*.pe
+*.obj
+*.exe
+*.pdb
+__pycache__/
